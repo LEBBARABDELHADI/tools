@@ -1,0 +1,6184 @@
+{
+ "01-unlock": {
+  "fichier": "01-unlock.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/login?from=%2F",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Path of the password file",
+    "x": 19.06,
+    "y": 31.74,
+    "l": 35.23,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Administrator password field",
+    "x": 19.06,
+    "y": 45.55,
+    "l": 61.88,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Continue",
+    "x": 80.97,
+    "y": 91.33,
+    "l": 6.69,
+    "h": 4.25
+   }
+  ]
+ },
+ "02-customize": {
+  "fichier": "02-customize.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Install suggested plugins",
+    "x": 21.09,
+    "y": 32.67,
+    "l": 17.04,
+    "h": 10.13
+   },
+   {
+    "n": 2,
+    "libellé": "Select plugins to install",
+    "x": 47.73,
+    "y": 32.67,
+    "l": 17.04,
+    "h": 10.13
+   }
+  ]
+ },
+ "03-installing": {
+  "fichier": "03-installing.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Suggested plugins and their status",
+    "x": 11.33,
+    "y": 36.09,
+    "l": 58.01,
+    "h": 53.36
+   },
+   {
+    "n": 2,
+    "libellé": "Installation log",
+    "x": 69.34,
+    "y": 36.09,
+    "l": 19.34,
+    "h": 53.36
+   }
+  ]
+ },
+ "04-admin": {
+  "fichier": "04-admin.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Username",
+    "x": 19.77,
+    "y": 27.07,
+    "l": 50.27,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Password (typed twice)",
+    "x": 19.77,
+    "y": 35.95,
+    "l": 50.27,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Full name",
+    "x": 19.77,
+    "y": 53.7,
+    "l": 50.27,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "E-mail address",
+    "x": 19.77,
+    "y": 62.57,
+    "l": 50.27,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Save and Continue",
+    "x": 75.89,
+    "y": 91.33,
+    "l": 11.76,
+    "h": 4.25
+   }
+  ]
+ },
+ "05-instance": {
+  "fichier": "05-instance.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Jenkins URL",
+    "x": 36.86,
+    "y": 23.77,
+    "l": 43.14,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Save and Finish",
+    "x": 77.5,
+    "y": 91.33,
+    "l": 10.15,
+    "h": 4.25
+   }
+  ]
+ },
+ "06-ready": {
+  "fichier": "06-ready.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Setup complete",
+    "x": 19.06,
+    "y": 16.26,
+    "l": 61.88,
+    "h": 6.6
+   },
+   {
+    "n": 2,
+    "libellé": "Start using Jenkins",
+    "x": 19.06,
+    "y": 29.92,
+    "l": 11.92,
+    "h": 4.25
+   }
+  ]
+ },
+ "07-dashboard": {
+  "fichier": "07-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "New Item",
+    "x": 1.41,
+    "y": 8.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Build Queue",
+    "x": 2.11,
+    "y": 22.67,
+    "l": 20.39,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "Build Executor Status",
+    "x": 2.11,
+    "y": 34.27,
+    "l": 11.13,
+    "h": 2.13
+   },
+   {
+    "n": 4,
+    "libellé": "Manage Jenkins",
+    "x": 91.41,
+    "y": 1.75,
+    "l": 2.97,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Create a job",
+    "x": 41.22,
+    "y": 38.75,
+    "l": 6.3,
+    "h": 2.63
+   },
+   {
+    "n": 6,
+    "libellé": "Version",
+    "x": 88.27,
+    "y": 93.63,
+    "l": 10.76,
+    "h": 4.75
+   }
+  ]
+ },
+ "08-new-item": {
+  "fichier": "08-new-item.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/view/all/newJob",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Item name",
+    "x": 20.7,
+    "y": 19.38,
+    "l": 58.59,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Freestyle project",
+    "x": 25.78,
+    "y": 44.88,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "Pipeline",
+    "x": 25.78,
+    "y": 32.88,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "Multibranch Pipeline",
+    "x": 25.78,
+    "y": 83.5,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 5,
+    "libellé": "OK",
+    "x": 20.7,
+    "y": 93.5,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "09-build-step": {
+  "fichier": "09-build-step.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-jenkins/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build Steps (section menu)",
+    "x": 1.41,
+    "y": 35.75,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Command: the shell script",
+    "x": 29.77,
+    "y": 37.44,
+    "l": 62.66,
+    "h": 21.43
+   },
+   {
+    "n": 3,
+    "libellé": "Add build step",
+    "x": 28.59,
+    "y": 74.12,
+    "l": 12.05,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Save",
+    "x": 28.59,
+    "y": 93.5,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "10-job": {
+  "fichier": "10-job.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-jenkins/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build Now",
+    "x": 1.41,
+    "y": 23.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Configure",
+    "x": 1.41,
+    "y": 33.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Workspace",
+    "x": 1.41,
+    "y": 18.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Build #1",
+    "x": 4.41,
+    "y": 61.88,
+    "l": 18.53,
+    "h": 3.34
+   }
+  ]
+ },
+ "11-console": {
+  "fichier": "11-console.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-jenkins/1/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Who started the build",
+    "x": 29.61,
+    "y": 17.47,
+    "l": 17.09,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Workspace on the node",
+    "x": 29.61,
+    "y": 23.28,
+    "l": 42.11,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Commands echoed by sh -xe",
+    "x": 29.61,
+    "y": 29.09,
+    "l": 17.75,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Build result",
+    "x": 29.61,
+    "y": 63.94,
+    "l": 11.82,
+    "h": 2.75
+   }
+  ]
+ },
+ "12-workspace": {
+  "fichier": "12-workspace.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-jenkins/ws/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "File created by the build",
+    "x": 30.31,
+    "y": 20.35,
+    "l": 6.75,
+    "h": 2.13
+   }
+  ]
+ },
+ "13-manage": {
+  "fichier": "13-manage.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Warning: builds on the built-in node",
+    "x": 5.63,
+    "y": 17.88,
+    "l": 91.02,
+    "h": 3.5
+   },
+   {
+    "n": 2,
+    "libellé": "Java support notice",
+    "x": 5.63,
+    "y": 25.71,
+    "l": 91.02,
+    "h": 2.4
+   },
+   {
+    "n": 3,
+    "libellé": "System",
+    "x": 2.03,
+    "y": 57.13,
+    "l": 46.95,
+    "h": 6.41
+   },
+   {
+    "n": 4,
+    "libellé": "Plugins",
+    "x": 2.03,
+    "y": 66.79,
+    "l": 46.95,
+    "h": 9.41
+   },
+   {
+    "n": 5,
+    "libellé": "Nodes",
+    "x": 51.02,
+    "y": 66.79,
+    "l": 46.95,
+    "h": 9.41
+   }
+  ]
+ },
+ "13b-manage-security": {
+  "fichier": "13b-manage-security.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Security",
+    "x": 2.03,
+    "y": 11.26,
+    "l": 46.95,
+    "h": 6.41
+   },
+   {
+    "n": 2,
+    "libellé": "Credentials",
+    "x": 51.02,
+    "y": 11.26,
+    "l": 46.95,
+    "h": 6.41
+   },
+   {
+    "n": 3,
+    "libellé": "Users",
+    "x": 51.02,
+    "y": 20.92,
+    "l": 46.95,
+    "h": 6.41
+   },
+   {
+    "n": 4,
+    "libellé": "System Information",
+    "x": 2.03,
+    "y": 39.61,
+    "l": 46.95,
+    "h": 6.41
+   },
+   {
+    "n": 5,
+    "libellé": "About Jenkins",
+    "x": 51.02,
+    "y": 49.27,
+    "l": 46.95,
+    "h": 6.41
+   }
+  ]
+ },
+ "14-nodes": {
+  "fichier": "14-nodes.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The built-in node (runs inside the controller)",
+    "x": 16.69,
+    "y": 29.36,
+    "l": 4.58,
+    "h": 3.5
+   },
+   {
+    "n": 2,
+    "libellé": "Architecture",
+    "x": 24.39,
+    "y": 27.76,
+    "l": 10.41,
+    "h": 6.2
+   },
+   {
+    "n": 3,
+    "libellé": "Free disk space",
+    "x": 50.29,
+    "y": 29.79,
+    "l": 4.93,
+    "h": 2.13
+   },
+   {
+    "n": 4,
+    "libellé": "New Node: add an agent (Module 12)",
+    "x": 62.19,
+    "y": 8.75,
+    "l": 10.03,
+    "h": 4.75
+   }
+  ]
+ },
+ "15-builtin-config": {
+  "fichier": "15-builtin-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/(built-in)/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Number of executors",
+    "x": 28.59,
+    "y": 11.88,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Labels",
+    "x": 28.59,
+    "y": 23.5,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Executors in use",
+    "x": 2.11,
+    "y": 37.92,
+    "l": 11.13,
+    "h": 2.13
+   }
+  ]
+ },
+ "16-about": {
+  "fichier": "16-about.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/about/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Exact Jenkins version",
+    "x": 9.53,
+    "y": 14,
+    "l": 67.88,
+    "h": 2.25
+   }
+  ]
+ },
+ "17-plugins": {
+  "fichier": "17-plugins.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/installed",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Installed plugins tab",
+    "x": 1.41,
+    "y": 25.75,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Available plugins (install new ones)",
+    "x": 1.41,
+    "y": 20.75,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 76.29,
+    "y": 17.61,
+    "l": 3.41,
+    "h": 1.75
+   }
+  ]
+ },
+ "18-pipeline-config": {
+  "fichier": "18-pipeline-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-pipeline/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Definition: Pipeline script",
+    "x": 28.59,
+    "y": 20.94,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "The pipeline (Groovy DSL)",
+    "x": 31.09,
+    "y": 32.56,
+    "l": 62.5,
+    "h": 43.75
+   },
+   {
+    "n": 3,
+    "libellé": "Save",
+    "x": 28.59,
+    "y": 93.5,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "19-pipeline-job": {
+  "fichier": "19-pipeline-job.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-pipeline/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build Now",
+    "x": 1.41,
+    "y": 18.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Stages (graph of all builds)",
+    "x": 1.41,
+    "y": 38.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Pipeline Syntax (snippet generator)",
+    "x": 1.41,
+    "y": 43.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Last successful artifacts",
+    "x": 36.95,
+    "y": 19.63,
+    "l": 5.56,
+    "h": 2.13
+   }
+  ]
+ },
+ "20-pipeline-build": {
+  "fichier": "20-pipeline-build.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-pipeline/1/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build Artifacts: the archived file",
+    "x": 34.14,
+    "y": 16.75,
+    "l": 7.36,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "Console Output",
+    "x": 1.41,
+    "y": 18.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Pipeline Overview (stage graph)",
+    "x": 1.41,
+    "y": 33.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Replay: re-run with an edited script",
+    "x": 1.41,
+    "y": 48.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Restart from Stage",
+    "x": 1.41,
+    "y": 43.25,
+    "l": 24.53,
+    "h": 4.75
+   }
+  ]
+ },
+ "21-pipeline-graph": {
+  "fichier": "21-pipeline-graph.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-pipeline/1/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Stage \"Build\"",
+    "x": 32.5,
+    "y": 26.75,
+    "l": 0.08,
+    "h": 0.13
+   },
+   {
+    "n": 2,
+    "libellé": "Stage \"Test\"",
+    "x": 43.44,
+    "y": 26.75,
+    "l": 0.08,
+    "h": 0.13
+   },
+   {
+    "n": 3,
+    "libellé": "Stage \"Package\"",
+    "x": 54.37,
+    "y": 26.75,
+    "l": 0.08,
+    "h": 0.13
+   },
+   {
+    "n": 4,
+    "libellé": "post { } section",
+    "x": 65.31,
+    "y": 26.75,
+    "l": 0.08,
+    "h": 0.13
+   }
+  ]
+ },
+ "m2-01-plugins-available": {
+  "fichier": "m2-01-plugins-available.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/available",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Search box",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 45,
+    "h": 5.75
+   },
+   {
+    "n": 2,
+    "libellé": "Install checkbox",
+    "x": 28.75,
+    "y": 21.23,
+    "l": 4.55,
+    "h": 14.82
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 89.45,
+    "y": 26.64,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 4,
+    "libellé": "Install button",
+    "x": 83.54,
+    "y": 8.75,
+    "l": 7.75,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-02-plugins-progress": {
+  "fichier": "m2-02-plugins-progress.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/updates/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Plugin being installed",
+    "x": 28.52,
+    "y": 27.88,
+    "l": 12.23,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Status of the plugin",
+    "x": 45.54,
+    "y": 27.88,
+    "l": 5.02,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Back to the dashboard",
+    "x": 30.5,
+    "y": 40.04,
+    "l": 13.13,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "Restart option",
+    "x": 0,
+    "y": 47.04,
+    "l": 79.28,
+    "h": 52.96
+   }
+  ]
+ },
+ "m2-03-plugins-installed": {
+  "fichier": "m2-03-plugins-installed.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/installed",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Name and version",
+    "x": 30.12,
+    "y": 22.33,
+    "l": 44.16,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "Health score",
+    "x": 76.29,
+    "y": 25.85,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 3,
+    "libellé": "Enable / disable",
+    "x": 82.15,
+    "y": 26.1,
+    "l": 5.16,
+    "h": 3.75
+   },
+   {
+    "n": 4,
+    "libellé": "Uninstall",
+    "x": 93.09,
+    "y": 25.47,
+    "l": 3.75,
+    "h": 5
+   }
+  ]
+ },
+ "m2-04-plugins-advanced": {
+  "fichier": "m2-04-plugins-advanced.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/advanced",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Upload a .hpi/.jpi file",
+    "x": 27.81,
+    "y": 36.21,
+    "l": 65,
+    "h": 7
+   },
+   {
+    "n": 2,
+    "libellé": "Or give its URL",
+    "x": 28.59,
+    "y": 54.46,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Deploy",
+    "x": 28.59,
+    "y": 62.46,
+    "l": 6.11,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Update site URL",
+    "x": 28.59,
+    "y": 83.86,
+    "l": 65,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-05-node-new": {
+  "fichier": "m2-05-node-new.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/computer/new",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Node name",
+    "x": 9.53,
+    "y": 19.38,
+    "l": 50,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Permanent Agent",
+    "x": 9.53,
+    "y": 31,
+    "l": 50,
+    "h": 14.24
+   },
+   {
+    "n": 3,
+    "libellé": "Create",
+    "x": 9.53,
+    "y": 52.24,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-06-node-config": {
+  "fichier": "m2-06-node-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/computer/createItem",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Description",
+    "x": 9.53,
+    "y": 26.88,
+    "l": 80,
+    "h": 12.88
+   },
+   {
+    "n": 2,
+    "libellé": "Number of executors",
+    "x": 9.53,
+    "y": 50.25,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Remote root directory",
+    "x": 9.53,
+    "y": 61.88,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Labels",
+    "x": 9.53,
+    "y": 73.5,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Usage",
+    "x": 9.53,
+    "y": 85.13,
+    "l": 80,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-07-node-launch": {
+  "fichier": "m2-07-node-launch.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/computer/createItem",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Launch method",
+    "x": 9.53,
+    "y": 29.13,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Availability",
+    "x": 9.53,
+    "y": 40.75,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Node properties",
+    "x": 9.53,
+    "y": 66.78,
+    "l": 14.2,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Save",
+    "x": 9.53,
+    "y": 84.93,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-08-node-connect": {
+  "fichier": "m2-08-node-connect.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/agent-1/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Unix commands",
+    "x": 28.28,
+    "y": 22.25,
+    "l": 27.25,
+    "h": 3.62
+   },
+   {
+    "n": 2,
+    "libellé": "The secret of this node",
+    "x": 61.22,
+    "y": 34.25,
+    "l": 5.89,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "WebSocket connection",
+    "x": 88.21,
+    "y": 34.25,
+    "l": 7.21,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Take offline",
+    "x": 73.2,
+    "y": 8.75,
+    "l": 19.93,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-09-nodes": {
+  "fichier": "m2-09-nodes.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/computer/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "agent-1, online",
+    "x": 9.69,
+    "y": 27.76,
+    "l": 80.63,
+    "h": 6
+   },
+   {
+    "n": 2,
+    "libellé": "The built-in node",
+    "x": 9.69,
+    "y": 33.88,
+    "l": 80.63,
+    "h": 6.2
+   },
+   {
+    "n": 3,
+    "libellé": "New Node",
+    "x": 62.19,
+    "y": 8.75,
+    "l": 10.03,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-10-builtin-zero": {
+  "fichier": "m2-10-builtin-zero.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/computer/(built-in)/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Number of executors: 0",
+    "x": 28.59,
+    "y": 11.88,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Usage",
+    "x": 28.59,
+    "y": 35.13,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Save",
+    "x": 28.59,
+    "y": 75.1,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-11-manage-after": {
+  "fichier": "m2-11-manage-after.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "CSP is not enforced yet",
+    "x": 5.63,
+    "y": 28.03,
+    "l": 91.02,
+    "h": 7.88
+   },
+   {
+    "n": 2,
+    "libellé": "Java 21 notice",
+    "x": 5.63,
+    "y": 17.88,
+    "l": 91.02,
+    "h": 2.4
+   },
+   {
+    "n": 3,
+    "libellé": "Configuration as Code",
+    "x": 2.03,
+    "y": 71.62,
+    "l": 46.95,
+    "h": 6.41
+   }
+  ]
+ },
+ "m2-12-casc": {
+  "fichier": "m2-12-casc.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configuration-as-code/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "No JCasC file yet",
+    "x": 36.04,
+    "y": 34.9,
+    "l": 27.91,
+    "h": 3
+   },
+   {
+    "n": 2,
+    "libellé": "Export the current configuration",
+    "x": 77.43,
+    "y": 8.75,
+    "l": 13.04,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Point Jenkins to a YAML file",
+    "x": 43.66,
+    "y": 39.15,
+    "l": 12.69,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-13-user-create": {
+  "fichier": "m2-13-user-create.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/securityRealm/addUser",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Username (the login)",
+    "x": 32.5,
+    "y": 18.72,
+    "l": 35,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Password, twice",
+    "x": 32.5,
+    "y": 30.35,
+    "l": 35,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Full name (shown in the UI and in the logs)",
+    "x": 32.5,
+    "y": 53.6,
+    "l": 35,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "E-mail address",
+    "x": 32.5,
+    "y": 65.22,
+    "l": 35,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Create User",
+    "x": 32.5,
+    "y": 76.97,
+    "l": 8.69,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-14-users": {
+  "fichier": "m2-14-users.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/securityRealm/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "admin",
+    "x": 9.69,
+    "y": 21.23,
+    "l": 80.63,
+    "h": 6
+   },
+   {
+    "n": 2,
+    "libellé": "alice",
+    "x": 9.69,
+    "y": 27.35,
+    "l": 80.63,
+    "h": 6
+   },
+   {
+    "n": 3,
+    "libellé": "bob",
+    "x": 9.69,
+    "y": 33.48,
+    "l": 80.63,
+    "h": 6
+   }
+  ]
+ },
+ "m2-15-security": {
+  "fichier": "m2-15-security.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configureSecurity/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Security realm",
+    "x": 9.53,
+    "y": 27.28,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Sign-up disabled",
+    "x": 12.03,
+    "y": 35.28,
+    "l": 14.08,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Password complexity",
+    "x": 12.03,
+    "y": 45.65,
+    "l": 77.5,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Authorization strategy",
+    "x": 9.53,
+    "y": 57.28,
+    "l": 80,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-16-matrix": {
+  "fichier": "m2-16-matrix.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configureSecurity/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "alice",
+    "x": 12.11,
+    "y": 14.97,
+    "l": 77.34,
+    "h": 6
+   },
+   {
+    "n": 2,
+    "libellé": "Job/Build",
+    "x": 13.05,
+    "y": 59.84,
+    "l": 11.72,
+    "h": 3.62
+   },
+   {
+    "n": 3,
+    "libellé": "Job/Configure",
+    "x": 37.11,
+    "y": 59.84,
+    "l": 11.72,
+    "h": 3.62
+   },
+   {
+    "n": 4,
+    "libellé": "Job/Read",
+    "x": 25.08,
+    "y": 63.97,
+    "l": 11.72,
+    "h": 3.62
+   },
+   {
+    "n": 5,
+    "libellé": "Run/Replay",
+    "x": 25.08,
+    "y": 73.53,
+    "l": 11.72,
+    "h": 3.62
+   }
+  ]
+ },
+ "m2-17-matrix-summary": {
+  "fichier": "m2-17-matrix-summary.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configureSecurity/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Add user",
+    "x": 73.4,
+    "y": 17.53,
+    "l": 7.18,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Every logged-in user",
+    "x": 12.11,
+    "y": 48.53,
+    "l": 77.34,
+    "h": 6
+   },
+   {
+    "n": 3,
+    "libellé": "admin: Administer",
+    "x": 12.11,
+    "y": 36.28,
+    "l": 77.34,
+    "h": 6
+   },
+   {
+    "n": 4,
+    "libellé": "alice: developer",
+    "x": 12.11,
+    "y": 30.15,
+    "l": 77.34,
+    "h": 6
+   },
+   {
+    "n": 5,
+    "libellé": "bob: read-only",
+    "x": 12.11,
+    "y": 24.03,
+    "l": 77.34,
+    "h": 6
+   }
+  ]
+ },
+ "m2-18-viewer-dashboard": {
+  "fichier": "m2-18-viewer-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Logged in as Bob Durand",
+    "x": 95,
+    "y": 1.75,
+    "l": 2.97,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Jobs: visible (Job/Read)",
+    "x": 28.59,
+    "y": 16.25,
+    "l": 69.38,
+    "h": 17.85
+   },
+   {
+    "n": 3,
+    "libellé": "No \"New Item\" and no gear icon",
+    "x": 0,
+    "y": 8.25,
+    "l": 26.56,
+    "h": 83.75
+   }
+  ]
+ },
+ "m2-19-access-denied": {
+  "fichier": "m2-19-access-denied.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-jenkins/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The missing permission",
+    "x": 28.59,
+    "y": 15.1,
+    "l": 69.38,
+    "h": 2.63
+   }
+  ]
+ },
+ "m2-20-proxy-broken": {
+  "fichier": "m2-20-proxy-broken.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "https://localhost:8443/manage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Reverse proxy warning",
+    "x": 5.63,
+    "y": 17.88,
+    "l": 91.02,
+    "h": 2.63
+   }
+  ]
+ },
+ "m2-21-jenkins-url": {
+  "fichier": "m2-21-jenkins-url.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "https://localhost:8443/manage/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Jenkins URL",
+    "x": 9.53,
+    "y": 23.67,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Administrator e-mail",
+    "x": 9.53,
+    "y": 35.29,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Resource root URL",
+    "x": 9.53,
+    "y": 56.54,
+    "l": 80,
+    "h": 4.75
+   }
+  ]
+ },
+ "m2-22-casc-dashboard": {
+  "fichier": "m2-22-casc-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8081/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "System message from casc.yaml",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 69.38,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "agent-1 declared as code (offline: no agent container here)",
+    "x": 0.78,
+    "y": 32.6,
+    "l": 25.78,
+    "h": 9.72
+   },
+   {
+    "n": 3,
+    "libellé": "admin, created by JCasC",
+    "x": 95,
+    "y": 1.75,
+    "l": 2.97,
+    "h": 4.75
+   }
+  ],
+  "image": "lab/jenkins-casc:2.580.2 (built FROM jenkins/jenkins:2.580.2-lts-jdk21)"
+ },
+ "m2-23-casc-loaded": {
+  "fichier": "m2-23-casc-loaded.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8081/manage/configuration-as-code/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The YAML file in use",
+    "x": 9.53,
+    "y": 33.81,
+    "l": 80.94,
+    "h": 3.32
+   },
+   {
+    "n": 2,
+    "libellé": "When it was applied",
+    "x": 9.53,
+    "y": 28.9,
+    "l": 80.94,
+    "h": 2.9
+   },
+   {
+    "n": 3,
+    "libellé": "Apply the file again after editing it",
+    "x": 56.9,
+    "y": 8.75,
+    "l": 14.75,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Export",
+    "x": 72.59,
+    "y": 8.75,
+    "l": 13.04,
+    "h": 4.75
+   }
+  ],
+  "image": "lab/jenkins-casc:2.580.2 (built FROM jenkins/jenkins:2.580.2-lts-jdk21)"
+ },
+ "m2-24-casc-manage": {
+  "fichier": "m2-24-casc-manage.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8081/manage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Only the Java notice is left",
+    "x": 5.63,
+    "y": 17.88,
+    "l": 91.02,
+    "h": 2.4
+   },
+   {
+    "n": 2,
+    "libellé": "Configuration as Code",
+    "x": 2.03,
+    "y": 59.42,
+    "l": 46.95,
+    "h": 6.41
+   }
+  ],
+  "image": "lab/jenkins-casc:2.580.2 (built FROM jenkins/jenkins:2.580.2-lts-jdk21)"
+ },
+ "m3-01-dashboard": {
+  "fichier": "m3-01-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "New Item",
+    "x": 1.41,
+    "y": 8.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Build History",
+    "x": 1.41,
+    "y": 13.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Manage Jenkins",
+    "x": 91.41,
+    "y": 1.75,
+    "l": 2.97,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Views (tabs)",
+    "x": 28.59,
+    "y": 16.25,
+    "l": 69.38,
+    "h": 8
+   },
+   {
+    "n": 5,
+    "libellé": "S = status, W = weather (health)",
+    "x": 28.75,
+    "y": 24.63,
+    "l": 69.06,
+    "h": 4.85
+   },
+   {
+    "n": 6,
+    "libellé": "Build Executor Status",
+    "x": 0.78,
+    "y": 42.6,
+    "l": 25.78,
+    "h": 9.72
+   },
+   {
+    "n": 7,
+    "libellé": "Search",
+    "x": 87.81,
+    "y": 1.75,
+    "l": 2.97,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-02-new-view": {
+  "fichier": "m3-02-new-view.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/newView",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "View name",
+    "x": 28.59,
+    "y": 19.38,
+    "l": 50,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "List View",
+    "x": 28.59,
+    "y": 31,
+    "l": 50,
+    "h": 8.43
+   },
+   {
+    "n": 3,
+    "libellé": "My View",
+    "x": 28.59,
+    "y": 41.18,
+    "l": 50,
+    "h": 5.53
+   },
+   {
+    "n": 4,
+    "libellé": "Create",
+    "x": 28.59,
+    "y": 53.71,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-03-view-config": {
+  "fichier": "m3-03-view-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/view/Reports/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Pick jobs one by one…",
+    "x": 28.59,
+    "y": 24.49,
+    "l": 8.84,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "…or with a regular expression",
+    "x": 28.59,
+    "y": 35.39,
+    "l": 30.39,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "build-.*",
+    "x": 31.09,
+    "y": 42.84,
+    "l": 62.5,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-04-view-tab": {
+  "fichier": "m3-04-view-tab.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/view/Reports/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The new view",
+    "x": 33.44,
+    "y": 16.5,
+    "l": 7.07,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Only the matching jobs",
+    "x": 40.75,
+    "y": 31.91,
+    "l": 6.16,
+    "h": 1.75
+   }
+  ]
+ },
+ "m3-05-new-item": {
+  "fichier": "m3-05-new-item.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/view/all/newJob",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Item name",
+    "x": 20.7,
+    "y": 19.38,
+    "l": 58.59,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Freestyle project",
+    "x": 25.78,
+    "y": 44.88,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "Pipeline (Module 4)",
+    "x": 25.78,
+    "y": 32.88,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "Folder",
+    "x": 25.78,
+    "y": 68.88,
+    "l": 52.34,
+    "h": 2.63
+   },
+   {
+    "n": 5,
+    "libellé": "OK",
+    "x": 20.7,
+    "y": 93.5,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-06-general": {
+  "fichier": "m3-06-general.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Description",
+    "x": 28.59,
+    "y": 20.02,
+    "l": 65,
+    "h": 12.88
+   },
+   {
+    "n": 2,
+    "libellé": "Discard old builds",
+    "x": 28.59,
+    "y": 39.77,
+    "l": 11.92,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Max # of builds to keep: 10",
+    "x": 33.59,
+    "y": 77.49,
+    "l": 60,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "This project is parameterized",
+    "x": 28.59,
+    "y": 99.49,
+    "l": 17.81,
+    "h": 0.51
+   }
+  ]
+ },
+ "m3-07-parameters": {
+  "fichier": "m3-07-parameters.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Choice parameter ENVIRONMENT",
+    "x": 32.27,
+    "y": 8.7,
+    "l": 60.16,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Choices, one per line",
+    "x": 32.27,
+    "y": 20.32,
+    "l": 60.16,
+    "h": 12.88
+   },
+   {
+    "n": 3,
+    "libellé": "String parameter VERSION",
+    "x": 32.27,
+    "y": 69.07,
+    "l": 60.16,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Default value",
+    "x": 32.27,
+    "y": 80.7,
+    "l": 60.16,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-08-boolean-restrict": {
+  "fichier": "m3-08-boolean-restrict.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Boolean parameter DRY_RUN",
+    "x": 32.27,
+    "y": 7.95,
+    "l": 60.16,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Restrict where this project can be run",
+    "x": 28.59,
+    "y": 65.03,
+    "l": 22.13,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Label expression: linux",
+    "x": 31.09,
+    "y": 72.48,
+    "l": 62.5,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Matching nodes",
+    "x": 31.09,
+    "y": 78.73,
+    "l": 62.5,
+    "h": 2.63
+   }
+  ]
+ },
+ "m3-09-scm-triggers": {
+  "fichier": "m3-09-scm-triggers.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Source Code Management: None (Git in Module 5)",
+    "x": 28.59,
+    "y": 8.71,
+    "l": 5.29,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "Trigger builds remotely",
+    "x": 28.59,
+    "y": 31.87,
+    "l": 24.68,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Build after other projects are built",
+    "x": 28.59,
+    "y": 36.07,
+    "l": 20,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Build periodically (cron)",
+    "x": 28.59,
+    "y": 40.27,
+    "l": 11.57,
+    "h": 2.75
+   },
+   {
+    "n": 5,
+    "libellé": "Poll SCM",
+    "x": 28.59,
+    "y": 48.67,
+    "l": 7.28,
+    "h": 2.75
+   }
+  ]
+ },
+ "m3-10-environment": {
+  "fichier": "m3-10-environment.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Delete workspace before build starts",
+    "x": 28.59,
+    "y": 10.48,
+    "l": 21.82,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Use secret text(s) or file(s)",
+    "x": 28.59,
+    "y": 14.68,
+    "l": 16.53,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Variable REPORT_API_TOKEN",
+    "x": 32.27,
+    "y": 38.51,
+    "l": 60.16,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Credential report-api-token",
+    "x": 32.27,
+    "y": 52.76,
+    "l": 52.45,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Timestamps",
+    "x": 28.59,
+    "y": 67.84,
+    "l": 22.8,
+    "h": 2.75
+   }
+  ]
+ },
+ "m3-11-build-step": {
+  "fichier": "m3-11-build-step.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Execute shell",
+    "x": 31.56,
+    "y": 10.79,
+    "l": 7.54,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Available environment variables",
+    "x": 32.05,
+    "y": 19.7,
+    "l": 21.65,
+    "h": 2.13
+   },
+   {
+    "n": 3,
+    "libellé": "The script",
+    "x": 29.77,
+    "y": 23.23,
+    "l": 62.66,
+    "h": 76.77
+   }
+  ]
+ },
+ "m3-12-post-build": {
+  "fichier": "m3-12-post-build.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Archive the artifacts",
+    "x": 31.56,
+    "y": 44.72,
+    "l": 11.19,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Files to archive: report-*.txt",
+    "x": 29.77,
+    "y": 53.66,
+    "l": 62.66,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Add post-build action",
+    "x": 28.59,
+    "y": 70.53,
+    "l": 15.73,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Save",
+    "x": 28.59,
+    "y": 82.28,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-13-build-with-params": {
+  "fichier": "m3-13-build-with-params.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/build?delay=0sec",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ENVIRONMENT (choice)",
+    "x": 28.59,
+    "y": 28.38,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "VERSION (string)",
+    "x": 28.59,
+    "y": 43.52,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "DRY_RUN (boolean)",
+    "x": 28.59,
+    "y": 51.52,
+    "l": 0.08,
+    "h": 0.13
+   },
+   {
+    "n": 4,
+    "libellé": "Build",
+    "x": 28.59,
+    "y": 64.4,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-14-queue": {
+  "fichier": "m3-14-queue.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build Executor Status: agent-1 idle (0/2)",
+    "x": 0.78,
+    "y": 42.6,
+    "l": 25.78,
+    "h": 9.72
+   },
+   {
+    "n": 2,
+    "libellé": "Build Queue (1): build-report is waiting",
+    "x": 0.78,
+    "y": 31.25,
+    "l": 25.78,
+    "h": 9.72
+   },
+   {
+    "n": 3,
+    "libellé": "The job build-report",
+    "x": 2.11,
+    "y": 37.72,
+    "l": 5.37,
+    "h": 1.88
+   }
+  ]
+ },
+ "m3-16-running": {
+  "fichier": "m3-16-running.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "agent-1 busy: build-report #5",
+    "x": 0.78,
+    "y": 42.6,
+    "l": 25.78,
+    "h": 14.97
+   },
+   {
+    "n": 2,
+    "libellé": "The job, building",
+    "x": 3.95,
+    "y": 52.57,
+    "l": 5.37,
+    "h": 1.88
+   }
+  ]
+ },
+ "m3-17-running-console": {
+  "fichier": "m3-17-running-console.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/5/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The log, live",
+    "x": 35.54,
+    "y": 58.13,
+    "l": 41.45,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The secret is masked",
+    "x": 35.54,
+    "y": 55.23,
+    "l": 12.48,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Abort the build",
+    "x": 65.27,
+    "y": 10.13,
+    "l": 1.25,
+    "h": 2
+   }
+  ]
+ },
+ "m3-18-abort-confirm": {
+  "fichier": "m3-18-abort-confirm.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/6/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Confirmation",
+    "x": 32.42,
+    "y": 42.31,
+    "l": 35.16,
+    "h": 8
+   },
+   {
+    "n": 2,
+    "libellé": "Confirm",
+    "x": 50.47,
+    "y": 50.44,
+    "l": 15.55,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-20-global-env": {
+  "fichier": "m3-20-global-env.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Environment variables (global)",
+    "x": 9.53,
+    "y": 25.94,
+    "l": 14.2,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Name",
+    "x": 13.2,
+    "y": 43.78,
+    "l": 75.16,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Value",
+    "x": 13.2,
+    "y": 55.4,
+    "l": 75.16,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-21-credential-kinds": {
+  "fichier": "m3-21-credential-kinds.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Username with password",
+    "x": 35.16,
+    "y": 24.94,
+    "l": 33.59,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "SSH key",
+    "x": 35.16,
+    "y": 45.06,
+    "l": 33.59,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "Secret file",
+    "x": 35.16,
+    "y": 53.19,
+    "l": 33.59,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "Secret text (selected)",
+    "x": 35.16,
+    "y": 61.31,
+    "l": 33.59,
+    "h": 2.63
+   },
+   {
+    "n": 5,
+    "libellé": "Certificate",
+    "x": 35.16,
+    "y": 69.44,
+    "l": 33.59,
+    "h": 2.63
+   },
+   {
+    "n": 6,
+    "libellé": "Next",
+    "x": 30.08,
+    "y": 82.31,
+    "l": 39.84,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-22-credential-secret": {
+  "fichier": "m3-22-credential-secret.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Scope",
+    "x": 30.08,
+    "y": 31.87,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Secret",
+    "x": 30.08,
+    "y": 42.75,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "ID",
+    "x": 30.08,
+    "y": 53.63,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Description",
+    "x": 30.08,
+    "y": 64.5,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Create",
+    "x": 30.08,
+    "y": 74.5,
+    "l": 39.84,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-23-credentials-list": {
+  "fichier": "m3-23-credentials-list.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The ID used by jobs",
+    "x": 13.36,
+    "y": 22.53,
+    "l": 8.67,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "Name / description",
+    "x": 13.36,
+    "y": 25.53,
+    "l": 19.02,
+    "h": 2.25
+   }
+  ]
+ },
+ "m3-24-api-token": {
+  "fichier": "m3-24-api-token.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/me/security/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Token name",
+    "x": 31.52,
+    "y": 34.44,
+    "l": 8.09,
+    "h": 3
+   },
+   {
+    "n": 2,
+    "libellé": "Shown only once",
+    "x": 31.52,
+    "y": 39.94,
+    "l": 36.96,
+    "h": 6.88
+   },
+   {
+    "n": 3,
+    "libellé": "The token (hidden by the course)",
+    "x": 32.46,
+    "y": 50.81,
+    "l": 34.23,
+    "h": 3
+   },
+   {
+    "n": 4,
+    "libellé": "Expiry date",
+    "x": 31.52,
+    "y": 58.06,
+    "l": 10.02,
+    "h": 2.13
+   },
+   {
+    "n": 5,
+    "libellé": "Done",
+    "x": 31.52,
+    "y": 60.81,
+    "l": 36.96,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-25-job-page": {
+  "fichier": "m3-25-job-page.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build with Parameters",
+    "x": 1.41,
+    "y": 23.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Artifacts of the last successful build",
+    "x": 35.23,
+    "y": 22.63,
+    "l": 13.05,
+    "h": 2.13
+   },
+   {
+    "n": 3,
+    "libellé": "Permalinks",
+    "x": 28.59,
+    "y": 29.13,
+    "l": 69.38,
+    "h": 3.3
+   },
+   {
+    "n": 4,
+    "libellé": "Build history: success, failure, aborted",
+    "x": 0.78,
+    "y": 51.25,
+    "l": 25.78,
+    "h": 46.48
+   }
+  ]
+ },
+ "m3-26-build-page": {
+  "fichier": "m3-26-build-page.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/2/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Who started it",
+    "x": 34.14,
+    "y": 28.06,
+    "l": 16.9,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "Archived artifacts",
+    "x": 34.14,
+    "y": 16.38,
+    "l": 7.36,
+    "h": 2.13
+   },
+   {
+    "n": 3,
+    "libellé": "Console Output",
+    "x": 1.41,
+    "y": 18.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Parameters",
+    "x": 1.41,
+    "y": 28.25,
+    "l": 24.53,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Edit build information",
+    "x": 1.41,
+    "y": 38.25,
+    "l": 24.53,
+    "h": 4.75
+   }
+  ]
+ },
+ "m3-27-console-timestamps": {
+  "fichier": "m3-27-console-timestamps.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/2/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Node and workspace",
+    "x": 35.54,
+    "y": 23.28,
+    "l": 24.33,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Global variable COMPANY",
+    "x": 35.54,
+    "y": 49.42,
+    "l": 15.77,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Secret masked",
+    "x": 35.54,
+    "y": 55.23,
+    "l": 12.48,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Post-build action",
+    "x": 35.54,
+    "y": 63.94,
+    "l": 13.14,
+    "h": 2.75
+   },
+   {
+    "n": 5,
+    "libellé": "Result",
+    "x": 35.54,
+    "y": 69.75,
+    "l": 11.82,
+    "h": 2.75
+   }
+  ]
+ },
+ "m3-28-parameters-page": {
+  "fichier": "m3-28-parameters-page.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/build-report/2/parameters/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ENVIRONMENT",
+    "x": 28.59,
+    "y": 15.75,
+    "l": 65,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "VERSION",
+    "x": 28.59,
+    "y": 32.13,
+    "l": 65,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "DRY_RUN",
+    "x": 28.59,
+    "y": 48.51,
+    "l": 7.7,
+    "h": 2.75
+   }
+  ]
+ },
+ "m3-29-env-vars": {
+  "fichier": "m3-29-env-vars.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/env-vars.html/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "BUILD_NUMBER",
+    "x": 9.53,
+    "y": 15,
+    "l": 80.94,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "BUILD_ID",
+    "x": 9.53,
+    "y": 20.25,
+    "l": 80.94,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "JOB_NAME",
+    "x": 9.53,
+    "y": 30.75,
+    "l": 80.94,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "BUILD_TAG",
+    "x": 9.53,
+    "y": 41.25,
+    "l": 80.94,
+    "h": 2.63
+   }
+  ]
+ },
+ "m4-02-pipeline-config": {
+  "fichier": "m4-02-pipeline-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Definition: Pipeline script",
+    "x": 28.59,
+    "y": 17.53,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "The Jenkinsfile",
+    "x": 31.09,
+    "y": 29.15,
+    "l": 62.5,
+    "h": 43.75
+   },
+   {
+    "n": 3,
+    "libellé": "Use Groovy Sandbox",
+    "x": 31.09,
+    "y": 76.15,
+    "l": 13.57,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Pipeline Syntax",
+    "x": 31.09,
+    "y": 83.15,
+    "l": 8.04,
+    "h": 2.13
+   }
+  ]
+ },
+ "m4-03-graph": {
+  "fichier": "m4-03-graph.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/2/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Stage Build",
+    "x": 32.19,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Stage Test",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Stage Package",
+    "x": 54.06,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "post { }",
+    "x": 65,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   }
+  ]
+ },
+ "m4-04-snippet": {
+  "fichier": "m4-04-snippet.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/pipeline-syntax/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Files to archive",
+    "x": 31.09,
+    "y": 7.95,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Generate Pipeline Script",
+    "x": 28.59,
+    "y": 76.07,
+    "l": 15,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "The generated step, ready to paste",
+    "x": 28.59,
+    "y": 82.07,
+    "l": 69.38,
+    "h": 12.88
+   }
+  ]
+ },
+ "m4-05-directive": {
+  "fichier": "m4-05-directive.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/directive-generator/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Directive: agent",
+    "x": 28.59,
+    "y": 8.72,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "label: Run on an agent matching a label",
+    "x": 31.09,
+    "y": 27.32,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Label: linux",
+    "x": 33.59,
+    "y": 38.95,
+    "l": 64.38,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "The generated directive",
+    "x": 28.59,
+    "y": 68.7,
+    "l": 69.38,
+    "h": 12.88
+   }
+  ]
+ },
+ "m4-06-globals": {
+  "fichier": "m4-06-globals.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/pipeline-syntax/globals",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "env",
+    "x": 28.59,
+    "y": 11.25,
+    "l": 1.98,
+    "h": 2
+   }
+  ]
+ },
+ "m4-07-build-with-params": {
+  "fichier": "m4-07-build-with-params.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-parameters/build?delay=0sec",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ENVIRONMENT = prod",
+    "x": 28.59,
+    "y": 28.38,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "VERSION = 1.2.0",
+    "x": 28.59,
+    "y": 43.52,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "RUN_SMOKE_TESTS",
+    "x": 28.59,
+    "y": 51.52,
+    "l": 0.08,
+    "h": 0.13
+   },
+   {
+    "n": 4,
+    "libellé": "Build",
+    "x": 28.59,
+    "y": 64.4,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m4-08-input": {
+  "fichier": "m4-08-input.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-parameters/3/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The question of the input step",
+    "x": 36.2,
+    "y": 72.19,
+    "l": 18.41,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Deploy (only admin may click it)",
+    "x": 36.51,
+    "y": 75.46,
+    "l": 3.95,
+    "h": 2
+   },
+   {
+    "n": 3,
+    "libellé": "Abort",
+    "x": 43.09,
+    "y": 75.46,
+    "l": 3.29,
+    "h": 2
+   }
+  ]
+ },
+ "m4-09-when-skipped": {
+  "fichier": "m4-09-when-skipped.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-parameters/2/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Validate",
+    "x": 32.19,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Approval: skipped (not prod)",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Deploy",
+    "x": 54.06,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "Smoke tests: skipped (RUN_SMOKE_TESTS=false)",
+    "x": 65,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   }
+  ]
+ },
+ "m4-10-parallel-graph": {
+  "fichier": "m4-10-parallel-graph.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-parallel/1/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Parallel block",
+    "x": 30.13,
+    "y": 23.75,
+    "l": 4.56,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Unit tests",
+    "x": 32.19,
+    "y": 26.63,
+    "l": 5.58,
+    "h": 12.75
+   },
+   {
+    "n": 3,
+    "libellé": "Lint: unstable (catchError)",
+    "x": 32.19,
+    "y": 35.38,
+    "l": 2.81,
+    "h": 12.75
+   },
+   {
+    "n": 4,
+    "libellé": "Flaky service: retried",
+    "x": 32.19,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 20.63
+   },
+   {
+    "n": 5,
+    "libellé": "Slow step: timeout caught",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   }
+  ]
+ },
+ "m4-11-tests": {
+  "fichier": "m4-11-tests.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-artifacts/2/testReport/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Failed tests",
+    "x": 28.28,
+    "y": 19,
+    "l": 9.58,
+    "h": 3.25
+   },
+   {
+    "n": 2,
+    "libellé": "The failed test, failing for 2 builds (Age 2)",
+    "x": 28.75,
+    "y": 30.85,
+    "l": 49.62,
+    "h": 6
+   },
+   {
+    "n": 3,
+    "libellé": "All tests, per package",
+    "x": 28.28,
+    "y": 43.6,
+    "l": 5.69,
+    "h": 3.25
+   }
+  ]
+ },
+ "m4-12-test-trend": {
+  "fichier": "m4-12-test-trend.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-artifacts/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Test Result Trend",
+    "x": 58.91,
+    "y": 21.63,
+    "l": 39.06,
+    "h": 3
+   },
+   {
+    "n": 2,
+    "libellé": "Artifacts",
+    "x": 35.23,
+    "y": 22.25,
+    "l": 13.05,
+    "h": 2.13
+   }
+  ]
+ },
+ "m4-13-replay": {
+  "fichier": "m4-13-replay.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-basics/2/replay/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The script of build #2, editable",
+    "x": 28.59,
+    "y": 19.6,
+    "l": 65,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "Run: a new build with the modified script",
+    "x": 28.59,
+    "y": 78.2,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m4-14-restart": {
+  "fichier": "m4-14-restart.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-parallel/1/restart/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Stage to restart from",
+    "x": 28.59,
+    "y": 18.72,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Run",
+    "x": 28.59,
+    "y": 30.47,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m4-15-syntax-error": {
+  "fichier": "m4-15-syntax-error.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-broken/1/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The first error",
+    "x": 42.12,
+    "y": 23.28,
+    "l": 17.75,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The second error",
+    "x": 42.12,
+    "y": 37.8,
+    "l": 32.23,
+    "h": 2.75
+   }
+  ]
+ },
+ "m4-16-groovy-warning": {
+  "fichier": "m4-16-groovy-warning.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/pipeline-variables/1/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Safe use (single quotes)",
+    "x": 36.2,
+    "y": 40.01,
+    "l": 18.41,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The warning",
+    "x": 36.2,
+    "y": 45.81,
+    "l": 59.89,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Masked, but the secret was in the command line",
+    "x": 36.2,
+    "y": 57.43,
+    "l": 7.87,
+    "h": 2.75
+   }
+  ]
+ },
+ "m5-01-plugin-gitea": {
+  "fichier": "m5-01-plugin-gitea.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/available",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Search: Gitea",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 45,
+    "h": 5.75
+   },
+   {
+    "n": 2,
+    "libellé": "Tick the Gitea plugin",
+    "x": 28.75,
+    "y": 21.23,
+    "l": 4.55,
+    "h": 12.2
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 89.45,
+    "y": 25.33,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 4,
+    "libellé": "Install",
+    "x": 83.54,
+    "y": 8.75,
+    "l": 7.75,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-02-credential": {
+  "fichier": "m5-02-credential.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Username: jenkins-bot",
+    "x": 30.08,
+    "y": 34.38,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Password: the access token of jenkins-bot",
+    "x": 30.08,
+    "y": 51.13,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "ID: gitea-jenkins-bot",
+    "x": 30.08,
+    "y": 62,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Create",
+    "x": 30.08,
+    "y": 82.88,
+    "l": 39.84,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-03-gitea-server": {
+  "fichier": "m5-03-gitea-server.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Display name",
+    "x": 10.7,
+    "y": 27.88,
+    "l": 77.66,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Server URL, as Jenkins reaches it",
+    "x": 10.7,
+    "y": 39.5,
+    "l": 77.66,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Manage hooks",
+    "x": 10.7,
+    "y": 51.88,
+    "l": 10.27,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Credentials used to create the webhooks",
+    "x": 13.2,
+    "y": 59.33,
+    "l": 67.45,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-04-scm-config": {
+  "fichier": "m5-04-scm-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory-main/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Definition: Pipeline script from SCM",
+    "x": 28.59,
+    "y": 15.03,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Repository URL",
+    "x": 34.77,
+    "y": 48.65,
+    "l": 57.66,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Credentials",
+    "x": 34.77,
+    "y": 60.28,
+    "l": 49.95,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-04b-script-path": {
+  "fichier": "m5-04b-script-path.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory-main/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Script Path: Jenkinsfile",
+    "x": 31.09,
+    "y": 71.15,
+    "l": 62.5,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Lightweight checkout",
+    "x": 31.09,
+    "y": 79.15,
+    "l": 13.85,
+    "h": 2.75
+   }
+  ]
+ },
+ "m5-05-multibranch-source": {
+  "fichier": "m5-05-multibranch-source.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Server: Lab Gitea",
+    "x": 29.77,
+    "y": 20.05,
+    "l": 62.66,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Credentials: jenkins-bot",
+    "x": 29.77,
+    "y": 31.67,
+    "l": 54.95,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Owner: lab",
+    "x": 29.77,
+    "y": 43.3,
+    "l": 62.66,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Repository: inventory",
+    "x": 29.77,
+    "y": 54.92,
+    "l": 62.66,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Behaviours: discover branches, pull requests…",
+    "x": 30.94,
+    "y": 75.92,
+    "l": 60.31,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-06-branches": {
+  "fichier": "m5-06-branches.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Branches tab",
+    "x": 28.75,
+    "y": 18.63,
+    "l": 9.72,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Pull Requests tab",
+    "x": 38.47,
+    "y": 18.63,
+    "l": 11.51,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "One job per branch",
+    "x": 40.75,
+    "y": 33.79,
+    "l": 4.16,
+    "h": 2.13
+   },
+   {
+    "n": 4,
+    "libellé": "Scan now",
+    "x": 1.41,
+    "y": 18.25,
+    "l": 24.53,
+    "h": 4.75
+   }
+  ]
+ },
+ "m5-07-prs": {
+  "fichier": "m5-07-prs.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory/view/change-requests/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "PR-1: the pull request of alice",
+    "x": 40.75,
+    "y": 33.79,
+    "l": 2.37,
+    "h": 2.13
+   }
+  ]
+ },
+ "m5-08-gitea-repo": {
+  "fichier": "m5-08-gitea-repo.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/src/branch/develop",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Branch: develop",
+    "x": 2.5,
+    "y": 34.2,
+    "l": 8.9,
+    "h": 3.75
+   },
+   {
+    "n": 2,
+    "libellé": "The Jenkinsfile, versioned with the code",
+    "x": 5.16,
+    "y": 50.07,
+    "l": 5.57,
+    "h": 2.5
+   },
+   {
+    "n": 3,
+    "libellé": "Status reported by Jenkins",
+    "x": 15.85,
+    "y": 40.7,
+    "l": 1.41,
+    "h": 2.25
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-09-gitea-webhook-form": {
+  "fichier": "m5-09-gitea-webhook-form.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/settings/hooks/gitea/new",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Target URL: the Gitea endpoint of Jenkins",
+    "x": 23.59,
+    "y": 17.48,
+    "l": 72.81,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Name",
+    "x": 23.59,
+    "y": 46.73,
+    "l": 72.81,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Secret (optional)",
+    "x": 23.59,
+    "y": 83.31,
+    "l": 72.81,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Branch filter: * (all branches)",
+    "x": 23.59,
+    "y": 96.8,
+    "l": 72.81,
+    "h": 3.2
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-10-gitea-delivery-error": {
+  "fichier": "m5-10-gitea-delivery-error.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/settings/hooks/1",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The latest delivery",
+    "x": 25.12,
+    "y": 50.72,
+    "l": 23.04,
+    "h": 3.76
+   },
+   {
+    "n": 2,
+    "libellé": "Response tab",
+    "x": 29.96,
+    "y": 55.36,
+    "l": 9.06,
+    "h": 5.88
+   },
+   {
+    "n": 3,
+    "libellé": "What happened",
+    "x": 76.05,
+    "y": 77.11,
+    "l": 14.64,
+    "h": 2.63
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-11-gitea-delivery-ok": {
+  "fichier": "m5-11-gitea-delivery-ok.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/settings/hooks/1",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The latest delivery",
+    "x": 25.12,
+    "y": 15.22,
+    "l": 22.73,
+    "h": 3.76
+   },
+   {
+    "n": 2,
+    "libellé": "Response tab",
+    "x": 29.96,
+    "y": 19.86,
+    "l": 10.24,
+    "h": 5.88
+   },
+   {
+    "n": 3,
+    "libellé": "What happened",
+    "x": 36.61,
+    "y": 21.54,
+    "l": 2.41,
+    "h": 2.63
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-12-push-cause": {
+  "fichier": "m5-12-push-cause.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory/job/develop/2/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Cause: the webhook",
+    "x": 34.14,
+    "y": 25.69,
+    "l": 31.43,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "The commit built",
+    "x": 34.14,
+    "y": 30.88,
+    "l": 4.55,
+    "h": 2.13
+   }
+  ]
+ },
+ "m5-13-main-graph": {
+  "fichier": "m5-13-main-graph.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/inventory/job/main/1/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Skipped on main",
+    "x": 48.74,
+    "y": 26.58,
+    "l": 11.96,
+    "h": 3.77
+   },
+   {
+    "n": 2,
+    "libellé": "Skipped on main",
+    "x": 58.19,
+    "y": 26.58,
+    "l": 11.96,
+    "h": 3.77
+   },
+   {
+    "n": 3,
+    "libellé": "Runs only on main",
+    "x": 67.63,
+    "y": 26.58,
+    "l": 11.96,
+    "h": 3.77
+   },
+   {
+    "n": 4,
+    "libellé": "Skipped: not a pull request",
+    "x": 77.08,
+    "y": 26.58,
+    "l": 11.96,
+    "h": 3.77
+   }
+  ]
+ },
+ "m5-14-gitea-pr": {
+  "fichier": "m5-14-gitea-pr.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/pulls/1",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "feature/stock-alerts into develop",
+    "x": 9.26,
+    "y": 0,
+    "l": 41.51,
+    "h": 2.01
+   },
+   {
+    "n": 2,
+    "libellé": "Checks of the pull request",
+    "x": 8.05,
+    "y": 37.46,
+    "l": 14.05,
+    "h": 2.5
+   },
+   {
+    "n": 3,
+    "libellé": "The status set by Jenkins",
+    "x": 9.69,
+    "y": 42.33,
+    "l": 15.88,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "Its description",
+    "x": 25.56,
+    "y": 42.71,
+    "l": 12.34,
+    "h": 2.13
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-15-gitea-commits": {
+  "fichier": "m5-15-gitea-commits.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/commits/branch/develop",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Status of the latest commit",
+    "x": 48.92,
+    "y": 48.38,
+    "l": 1.41,
+    "h": 2.25
+   },
+   {
+    "n": 2,
+    "libellé": "The commit pushed by alice",
+    "x": 32.35,
+    "y": 48.38,
+    "l": 16.26,
+    "h": 2.13
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m5-16-gitea-pr-failed": {
+  "fichier": "m5-16-gitea-pr-failed.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/inventory/pulls/1",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The new commit of alice",
+    "x": 12.03,
+    "y": 31.33,
+    "l": 29.3,
+    "h": 1.88
+   },
+   {
+    "n": 2,
+    "libellé": "The check is red",
+    "x": 8.05,
+    "y": 37.46,
+    "l": 14.74,
+    "h": 2.5
+   },
+   {
+    "n": 3,
+    "libellé": "The status set by Jenkins",
+    "x": 25.25,
+    "y": 42.33,
+    "l": 21.17,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "Still mergeable: no branch protection yet",
+    "x": 8.05,
+    "y": 50.21,
+    "l": 63.59,
+    "h": 2.5
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m6-01-build-summary": {
+  "fichier": "m6-01-build-summary.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/main/2/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The versioned jar",
+    "x": 34.14,
+    "y": 16.75,
+    "l": 7.36,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "Started by the webhook",
+    "x": 34.14,
+    "y": 25.69,
+    "l": 29.72,
+    "h": 2.13
+   },
+   {
+    "n": 3,
+    "libellé": "Tests",
+    "x": 37.35,
+    "y": 44.44,
+    "l": 6.02,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "Coverage",
+    "x": 40.39,
+    "y": 56.75,
+    "l": 23.56,
+    "h": 2.63
+   },
+   {
+    "n": 5,
+    "libellé": "Code quality: one warning",
+    "x": 40.36,
+    "y": 69.13,
+    "l": 9.23,
+    "h": 3.62
+   },
+   {
+    "n": 6,
+    "libellé": "The quality gate made the build UNSTABLE",
+    "x": 37.27,
+    "y": 73.88,
+    "l": 26.69,
+    "h": 2.63
+   }
+  ]
+ },
+ "m6-02-trends": {
+  "fichier": "m6-02-trends.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/main/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Tests per build",
+    "x": 58.91,
+    "y": 18.38,
+    "l": 39.06,
+    "h": 3
+   },
+   {
+    "n": 2,
+    "libellé": "Coverage per build",
+    "x": 58.91,
+    "y": 46.38,
+    "l": 39.06,
+    "h": 3
+   },
+   {
+    "n": 3,
+    "libellé": "Warnings per build: 1, then 0",
+    "x": 58.91,
+    "y": 74.38,
+    "l": 39.06,
+    "h": 3
+   },
+   {
+    "n": 4,
+    "libellé": "The jar of build #3",
+    "x": 35.23,
+    "y": 20.75,
+    "l": 13.05,
+    "h": 2.13
+   }
+  ]
+ },
+ "m6-03-checkstyle": {
+  "fichier": "m6-03-checkstyle.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/main/2/checkstyle/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "File and line",
+    "x": 35.47,
+    "y": 79.57,
+    "l": 6.9,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "The rule",
+    "x": 67.28,
+    "y": 79.57,
+    "l": 9.75,
+    "h": 2.13
+   },
+   {
+    "n": 3,
+    "libellé": "Severity",
+    "x": 78.29,
+    "y": 79.57,
+    "l": 2.58,
+    "h": 2.13
+   }
+  ]
+ },
+ "m6-04-issue-source": {
+  "fichier": "m6-04-issue-source.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/main/2/checkstyle/source.6c5e5296-1610-4976-b493-d8dd64ba9402/#16",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The message, on the source line",
+    "x": 36.11,
+    "y": 55.16,
+    "l": 14.12,
+    "h": 2.63
+   }
+  ]
+ },
+ "m6-05-coverage": {
+  "fichier": "m6-05-coverage.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-web/job/main/1/coverage/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Overview",
+    "x": 28.75,
+    "y": 17.75,
+    "l": 7.96,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Lines 90% (18 covered, 2 missed), methods 66.67%, branches 100%",
+    "x": 28.59,
+    "y": 25.5,
+    "l": 27.81,
+    "h": 5.75
+   },
+   {
+    "n": 3,
+    "libellé": "Trend over the builds",
+    "x": 58.28,
+    "y": 25.5,
+    "l": 39.69,
+    "h": 5.75
+   },
+   {
+    "n": 4,
+    "libellé": "Per file, with the source",
+    "x": 59.15,
+    "y": 17.75,
+    "l": 5.39,
+    "h": 4.25
+   }
+  ]
+ },
+ "m6-06-flake8": {
+  "fichier": "m6-06-flake8.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-py/job/main/1/flake8/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "E501: line too long",
+    "x": 30.47,
+    "y": 79.57,
+    "l": 2.5,
+    "h": 2.13
+   },
+   {
+    "n": 2,
+    "libellé": "F401: unused import",
+    "x": 30.47,
+    "y": 84.32,
+    "l": 2.52,
+    "h": 2.13
+   }
+  ]
+ },
+ "m6-07-osv": {
+  "fichier": "m6-07-osv.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-py/job/main/1/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The scan of the dependencies",
+    "x": 37.51,
+    "y": 14.68,
+    "l": 34.21,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Summary",
+    "x": 56.61,
+    "y": 35.01,
+    "l": 14.45,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "The version that fixes it",
+    "x": 29.61,
+    "y": 52.44,
+    "l": 65.16,
+    "h": 5.65
+   }
+  ]
+ },
+ "m6-08-py-stages": {
+  "fichier": "m6-08-py-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-py/job/main/1/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Unit tests",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Code quality: unstable (quality gate)",
+    "x": 54.06,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Security: unstable (vulnerabilities)",
+    "x": 65,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "Package: the wheel is still built",
+    "x": 75.94,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   }
+  ]
+ },
+ "m6-09-py-green": {
+  "fichier": "m6-09-py-green.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-py/job/main/3/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Code quality: passed (old report deleted first)",
+    "x": 54.06,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Security: passed (whole tree pinned)",
+    "x": 65,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Package",
+    "x": 75.94,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   }
+  ]
+ },
+ "m6-10-gitea-package": {
+  "fichier": "m6-10-gitea-package.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/-/packages/maven/com.example:stock-api/1.0.5",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The package and its version",
+    "x": 2.19,
+    "y": 27.64,
+    "l": 32.12,
+    "h": 5
+   },
+   {
+    "n": 2,
+    "libellé": "Published by the bot account of Jenkins",
+    "x": 15.95,
+    "y": 32.14,
+    "l": 6.45,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Installation: how other projects use it",
+    "x": 3.28,
+    "y": 38.26,
+    "l": 6.71,
+    "h": 3.13
+   },
+   {
+    "n": 4,
+    "libellé": "The jar and the POM",
+    "x": 78.83,
+    "y": 60.64,
+    "l": 6.01,
+    "h": 2.88
+   },
+   {
+    "n": 5,
+    "libellé": "One version per build of main",
+    "x": 78.83,
+    "y": 74.51,
+    "l": 7.03,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m6-11-publish-stage": {
+  "fichier": "m6-11-publish-stage.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/main/5/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Publish: only on main",
+    "x": 81.41,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "mvn deploy with the CI settings",
+    "x": 31.17,
+    "y": 48.69,
+    "l": 37.93,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Version 1.0.5 = build #5",
+    "x": 42.37,
+    "y": 67.24,
+    "l": 16.43,
+    "h": 2.75
+   }
+  ]
+ },
+ "m6-12-test-report": {
+  "fichier": "m6-12-test-report.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/feature%252Frestock-rule/2/testReport/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The failed tests of this build",
+    "x": 28.28,
+    "y": 19,
+    "l": 9.58,
+    "h": 3.25
+   },
+   {
+    "n": 2,
+    "libellé": "The failed test: click it for the details",
+    "x": 32.62,
+    "y": 32.41,
+    "l": 20.99,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Per package: 1 failed, 0 skipped, 3 passed",
+    "x": 28.28,
+    "y": 43.6,
+    "l": 5.69,
+    "h": 3.25
+   }
+  ]
+ },
+ "m6-13-test-failure": {
+  "fichier": "m6-13-test-failure.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api/job/feature%252Frestock-rule/2/testReport/com.example.stock/StockTest/raisesRestockAlertsBelowTheMinimum/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The assertion: expected true, got false",
+    "x": 29.61,
+    "y": 23.5,
+    "l": 7.07,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Stack trace: StockTest.java line 40",
+    "x": 29.61,
+    "y": 35.4,
+    "l": 6.83,
+    "h": 2.88
+   }
+  ]
+ },
+ "m7-01-plugin-docker": {
+  "fichier": "m7-01-plugin-docker.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/available",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Search: Docker Pipeline",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 45,
+    "h": 5.75
+   },
+   {
+    "n": 2,
+    "libellé": "Tick Docker Pipeline",
+    "x": 28.75,
+    "y": 21.23,
+    "l": 4.55,
+    "h": 24.95
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 89.45,
+    "y": 31.7,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 4,
+    "libellé": "Install",
+    "x": 83.54,
+    "y": 8.75,
+    "l": 7.75,
+    "h": 4.75
+   }
+  ]
+ },
+ "m7-02-stages": {
+  "fichier": "m7-02-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-service/job/main/7/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Unit tests: in a node container",
+    "x": 26.72,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Container test: the image starts and is healthy",
+    "x": 48.59,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Publish: push to the registry",
+    "x": 59.53,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "Deploy to staging",
+    "x": 70.47,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   }
+  ]
+ },
+ "m7-03-gitea-image": {
+  "fichier": "m7-03-gitea-image.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3000/lab/-/packages/container/stock-service/1.0.7",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The image and its tag",
+    "x": 2.19,
+    "y": 27.64,
+    "l": 21.87,
+    "h": 5
+   },
+   {
+    "n": 2,
+    "libellé": "Pushed by the bot of Jenkins",
+    "x": 16.76,
+    "y": 32.14,
+    "l": 6.45,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "How to pull it",
+    "x": 4.53,
+    "y": 48.3,
+    "l": 70.94,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Platform and size",
+    "x": 30.8,
+    "y": 85.46,
+    "l": 7.07,
+    "h": 2.88
+   },
+   {
+    "n": 5,
+    "libellé": "Tags: versions, sha-…, latest, branch tags",
+    "x": 78.83,
+    "y": 60.64,
+    "l": 7.55,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "Gitea",
+   "version": "28.4.0",
+   "image": "docker.gitea.com/gitea:28.4.0"
+  }
+ },
+ "m7-04-container-test-failed": {
+  "fichier": "m7-04-container-test-failed.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-service/job/feature%252Fwrong-port/3/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Container test failed",
+    "x": 48.59,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Publish and Deploy: skipped, the bad image goes nowhere",
+    "x": 59.53,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "The image under test",
+    "x": 37.76,
+    "y": 53.63,
+    "l": 33.55,
+    "h": 2.75
+   }
+  ]
+ },
+ "m7-05-container-logs": {
+  "fichier": "m7-05-container-logs.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-service/job/feature%252Fwrong-port/3/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Docker marked the container unhealthy",
+    "x": 40.8,
+    "y": 37.62,
+    "l": 11.82,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The logs say why: port 3000, not 8080",
+    "x": 36.2,
+    "y": 52.14,
+    "l": 28.28,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Nothing is published",
+    "x": 29.61,
+    "y": 72.47,
+    "l": 32.89,
+    "h": 2.75
+   }
+  ]
+ },
+ "m7-06-agent-labels": {
+  "fichier": "m7-06-agent-labels.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/agent-1/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Labels: linux docker",
+    "x": 28.59,
+    "y": 32.5,
+    "l": 65,
+    "h": 4.75
+   }
+  ]
+ },
+ "bas-01-hello-stages": {
+  "fichier": "bas-01-hello-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/hello-pipeline/2/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build",
+    "x": 32.19,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Test",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Package: the artifact is archived",
+    "x": 54.06,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "post { success }",
+    "x": 65,
+    "y": 26.38,
+    "l": 10.47,
+    "h": 4.25
+   }
+  ]
+ },
+ "bas-02-fail-stages": {
+  "fichier": "bas-02-fail-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/basics-fail/1/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Test failed",
+    "x": 43.13,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Package: skipped",
+    "x": 52.9,
+    "y": 23.63,
+    "l": 5.13,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "The command that failed",
+    "x": 31.17,
+    "y": 53.63,
+    "l": 18.4,
+    "h": 2.75
+   }
+  ]
+ },
+ "bas-03-tests-build": {
+  "fichier": "bas-03-tests-build.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/basics-tests/1/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The archived artifact",
+    "x": 35.55,
+    "y": 19.19,
+    "l": 4.3,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Tests: 1 failure",
+    "x": 4.3,
+    "y": 34.19,
+    "l": 3.39,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "The failed test",
+    "x": 28.44,
+    "y": 49.81,
+    "l": 26.29,
+    "h": 11.31
+   }
+  ]
+ },
+ "bas-04-test-report": {
+  "fichier": "bas-04-test-report.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/basics-tests/1/testReport/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The failed test",
+    "x": 28.28,
+    "y": 19,
+    "l": 9.58,
+    "h": 3.25
+   },
+   {
+    "n": 2,
+    "libellé": "rejects_negative_stock",
+    "x": 32.62,
+    "y": 32.41,
+    "l": 12.57,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "3 tests: 1 failed, 2 passed",
+    "x": 28.28,
+    "y": 43.6,
+    "l": 5.69,
+    "h": 3.25
+   }
+  ]
+ },
+ "bas-05-secret-masked": {
+  "fichier": "bas-05-secret-masked.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/basics-secret/1/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Jenkins knows the secret",
+    "x": 29.61,
+    "y": 40.71,
+    "l": 31.57,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The script used it",
+    "x": 34.22,
+    "y": 52.33,
+    "l": 9.84,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Printed by mistake: masked",
+    "x": 34.22,
+    "y": 61.04,
+    "l": 7.87,
+    "h": 2.75
+   }
+  ]
+ },
+ "m8-01-plugin-kubernetes": {
+  "fichier": "m8-01-plugin-kubernetes.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/available",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Search: Kubernetes",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 45,
+    "h": 5.75
+   },
+   {
+    "n": 2,
+    "libellé": "Tick Kubernetes (the plugin itself)",
+    "x": 28.75,
+    "y": 21.23,
+    "l": 4.55,
+    "h": 12.2
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 89.45,
+    "y": 25.33,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 4,
+    "libellé": "Install",
+    "x": 83.54,
+    "y": 8.75,
+    "l": 7.75,
+    "h": 4.75
+   }
+  ]
+ },
+ "m8-02-new-cloud": {
+  "fichier": "m8-02-new-cloud.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/cloud/new",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Cloud name: kind-lab",
+    "x": 9.53,
+    "y": 19.38,
+    "l": 50,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Type: Kubernetes",
+    "x": 9.53,
+    "y": 31,
+    "l": 8.52,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "Create",
+    "x": 9.53,
+    "y": 40.63,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m8-03-cloud-config": {
+  "fichier": "m8-03-cloud-config.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/cloud/create",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Kubernetes URL: the API server",
+    "x": 9.53,
+    "y": 14.97,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Server certificate: the CA of the cluster",
+    "x": 9.53,
+    "y": 32.6,
+    "l": 80,
+    "h": 12.88
+   },
+   {
+    "n": 3,
+    "libellé": "Namespace of the agent pods",
+    "x": 9.53,
+    "y": 58.35,
+    "l": 80,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Credential: the ServiceAccount token",
+    "x": 9.53,
+    "y": 87.6,
+    "l": 72.29,
+    "h": 4.75
+   },
+   {
+    "n": 5,
+    "libellé": "Test Connection: connected",
+    "x": 9.53,
+    "y": 95.6,
+    "l": 69.06,
+    "h": 2.63
+   }
+  ]
+ },
+ "m8-04-cloud-jenkins-url": {
+  "fichier": "m8-04-cloud-jenkins-url.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/cloud/kind-lab/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Credential: the ServiceAccount token",
+    "x": 28.59,
+    "y": 17.47,
+    "l": 57.29,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Test Connection",
+    "x": 28.59,
+    "y": 25.47,
+    "l": 54.06,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "WebSocket: agents connect over HTTP",
+    "x": 28.59,
+    "y": 34.47,
+    "l": 8.54,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Jenkins URL as seen from the pods",
+    "x": 28.59,
+    "y": 48.3,
+    "l": 65,
+    "h": 4.75
+   }
+  ]
+ },
+ "m8-05-deploy-params": {
+  "fichier": "m8-05-deploy-params.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-deploy/build?delay=0sec",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "VERSION: the image tag to deploy",
+    "x": 28.59,
+    "y": 28.38,
+    "l": 65,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Build",
+    "x": 28.59,
+    "y": 40.13,
+    "l": 8.13,
+    "h": 4.75
+   }
+  ]
+ },
+ "m8-06-deploy-stages": {
+  "fichier": "m8-06-deploy-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-deploy/13/stages/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Deploy: helm upgrade --install",
+    "x": 48.59,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Smoke test from inside the cluster",
+    "x": 59.53,
+    "y": 26.38,
+    "l": 13.75,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "The build ran in a pod of the cluster",
+    "x": 73.32,
+    "y": 41.19,
+    "l": 9.46,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "post: the state of the Deployment",
+    "x": 31.17,
+    "y": 48.69,
+    "l": 20.49,
+    "h": 2.88
+   }
+  ]
+ },
+ "m8-07-deploy-history": {
+  "fichier": "m8-07-deploy-history.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-deploy/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build with Parameters",
+    "x": 4.3,
+    "y": 19.19,
+    "l": 11.88,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "The history: every deployment and its result",
+    "x": 4.09,
+    "y": 67.52,
+    "l": 2.33,
+    "h": 2.75
+   }
+  ]
+ },
+ "m9-01-ssh-credential": {
+  "fichier": "m9-01-ssh-credential.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ID: web-1-deploy",
+    "x": 30.08,
+    "y": 21,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Username on the target: jenkins",
+    "x": 30.08,
+    "y": 42.75,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Private key: entered directly",
+    "x": 30.08,
+    "y": 59.62,
+    "l": 9.45,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "The private key (hidden by the course)",
+    "x": 32.58,
+    "y": 74.83,
+    "l": 37.34,
+    "h": 22.25
+   }
+  ]
+ },
+ "m9-02-script-approval": {
+  "fichier": "m9-02-script-approval.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/scriptApproval/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The signature the pipeline asked for",
+    "x": 66.17,
+    "y": 21.25,
+    "l": 22.36,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Approve: never for this one",
+    "x": 28.59,
+    "y": 21,
+    "l": 5.6,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Deny",
+    "x": 56.51,
+    "y": 21,
+    "l": 3.92,
+    "h": 2.88
+   }
+  ]
+ },
+ "m9-03-folder-credentials": {
+  "fichier": "m9-03-folder-credentials.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/team-stock/credentials/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "A credential stored in the folder",
+    "x": 13.05,
+    "y": 17.25,
+    "l": 9.95,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "Stores scoped to this folder",
+    "x": 9.22,
+    "y": 81,
+    "l": 10.73,
+    "h": 3.25
+   },
+   {
+    "n": 3,
+    "libellé": "Stores from parent: the global credentials",
+    "x": 9.22,
+    "y": 99.75,
+    "l": 11.8,
+    "h": 0.25
+   }
+  ]
+ },
+ "m10-01-plugin-ansible": {
+  "fichier": "m10-01-plugin-ansible.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/available",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Search: Ansible",
+    "x": 28.59,
+    "y": 8.25,
+    "l": 45,
+    "h": 5.75
+   },
+   {
+    "n": 2,
+    "libellé": "Tick Ansible",
+    "x": 28.75,
+    "y": 21.23,
+    "l": 4.55,
+    "h": 15.82
+   },
+   {
+    "n": 3,
+    "libellé": "Health score",
+    "x": 89.45,
+    "y": 27.14,
+    "l": 2.5,
+    "h": 4
+   },
+   {
+    "n": 4,
+    "libellé": "Install",
+    "x": 83.54,
+    "y": 8.75,
+    "l": 7.75,
+    "h": 4.75
+   }
+  ]
+ },
+ "m10-02-plugins-installes": {
+  "fichier": "m10-02-plugins-installes.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/updates/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Installed and loaded",
+    "x": 28.52,
+    "y": 27.88,
+    "l": 4.44,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "This one needs a restart",
+    "x": 44.78,
+    "y": 34.92,
+    "l": 27.53,
+    "h": 2.88
+   },
+   {
+    "n": 3,
+    "libellé": "Safe restart: waits for running builds",
+    "x": 0,
+    "y": 65.98,
+    "l": 79.28,
+    "h": 34.02
+   }
+  ]
+ },
+ "m10-03-tool-ansible": {
+  "fichier": "m10-03-tool-ansible.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configureTools/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Ansible installations (added by the plugin)",
+    "x": 9.53,
+    "y": 22.78,
+    "l": 80,
+    "h": 3
+   },
+   {
+    "n": 2,
+    "libellé": "Name used by the pipeline: installation: …",
+    "x": 10.7,
+    "y": 46.15,
+    "l": 77.66,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Folder of ansible-playbook on the agent",
+    "x": 10.7,
+    "y": 57.78,
+    "l": 77.66,
+    "h": 4.75
+   }
+  ]
+ },
+ "m10-04-ansible-console": {
+  "fichier": "m10-04-ansible-console.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-ansible/7/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The command built by the plugin",
+    "x": 51.34,
+    "y": 14.68,
+    "l": 38.82,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Temporary key file from the credential",
+    "x": 29.61,
+    "y": 14.68,
+    "l": 62.52,
+    "h": 5.65
+   },
+   {
+    "n": 3,
+    "libellé": "Extra variables, hidden in the log",
+    "x": 29.61,
+    "y": 17.59,
+    "l": 63.84,
+    "h": 5.65
+   },
+   {
+    "n": 4,
+    "libellé": "Already installed: ok",
+    "x": 29.61,
+    "y": 43.72,
+    "l": 13.8,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-05-ansible-recap": {
+  "fichier": "m10-05-ansible-recap.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-ansible/7/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "One line per server",
+    "x": 29.61,
+    "y": 47.56,
+    "l": 7.21,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Three changes: folder, page, link",
+    "x": 53.97,
+    "y": 50.46,
+    "l": 6.55,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "Smoke test of the pipeline",
+    "x": 34.22,
+    "y": 85.32,
+    "l": 12.48,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-06-ansible-builds": {
+  "fichier": "m10-06-ansible-builds.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-ansible/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "#7: 1.0.8 deployed",
+    "x": 42.98,
+    "y": 41.17,
+    "l": 1.95,
+    "h": 2.88
+   },
+   {
+    "n": 2,
+    "libellé": "#6: dry run, nothing changed",
+    "x": 4.09,
+    "y": 76.86,
+    "l": 1.91,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "#5: check mode failed (section 10.2)",
+    "x": 44.44,
+    "y": 38.55,
+    "l": 2,
+    "h": 2.88
+   },
+   {
+    "n": 4,
+    "libellé": "#2: without become, permission denied",
+    "x": 4.09,
+    "y": 94.2,
+    "l": 1.9,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-07-stock-web-app-1": {
+  "fichier": "m10-07-stock-web-app-1.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8091/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The version deployed by Ansible",
+    "x": 0.63,
+    "y": 2.68,
+    "l": 98.75,
+    "h": 4.63
+   },
+   {
+    "n": 2,
+    "libellé": "Variables of the inventory: environment, host",
+    "x": 0.63,
+    "y": 9.98,
+    "l": 98.75,
+    "h": 2.25
+   }
+  ],
+  "outil": {
+   "nom": "nginx on app-1",
+   "version": "deployed by Ansible",
+   "image": "lab/managed-node:1"
+  }
+ },
+ "m10-08-secret-file": {
+  "fichier": "m10-08-secret-file.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The kubeconfig, uploaded",
+    "x": 29.3,
+    "y": 41,
+    "l": 39.84,
+    "h": 7
+   },
+   {
+    "n": 2,
+    "libellé": "ID used by the pipeline",
+    "x": 30.08,
+    "y": 54.13,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Say which account it is",
+    "x": 30.08,
+    "y": 65,
+    "l": 39.84,
+    "h": 4.75
+   }
+  ]
+ },
+ "m10-09-tf-plan": {
+  "fichier": "m10-09-tf-plan.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/platform-terraform/4/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "One resource changed in place",
+    "x": 60.56,
+    "y": 14.98,
+    "l": 16.43,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "The change of the pull request",
+    "x": 40.15,
+    "y": 32.41,
+    "l": 21.7,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "The summary to read before approving",
+    "x": 29.61,
+    "y": 58.54,
+    "l": 28.28,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-10-tf-approve": {
+  "fichier": "m10-10-tf-approve.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/platform-terraform/5/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Terraform puts the code back",
+    "x": 40.15,
+    "y": 11.41,
+    "l": 21.04,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "Read the plan…",
+    "x": 29.61,
+    "y": 37.54,
+    "l": 28.28,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "…then decide",
+    "x": 29.61,
+    "y": 86.92,
+    "l": 23.67,
+    "h": 2.75
+   },
+   {
+    "n": 4,
+    "libellé": "Apply: only the submitter (admin)",
+    "x": 29.92,
+    "y": 90.2,
+    "l": 3.29,
+    "h": 2
+   },
+   {
+    "n": 5,
+    "libellé": "Abort: nothing is changed",
+    "x": 35.85,
+    "y": 90.2,
+    "l": 3.29,
+    "h": 2
+   }
+  ]
+ },
+ "m10-11-sonar-token": {
+  "fichier": "m10-11-sonar-token.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/account/security",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Name: who uses it",
+    "x": 6.56,
+    "y": 49.75,
+    "l": 19.3,
+    "h": 4.5
+   },
+   {
+    "n": 2,
+    "libellé": "Shown once: copy it into Jenkins",
+    "x": 10.39,
+    "y": 57.38,
+    "l": 20.28,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m10-12-sonar-webhook": {
+  "fichier": "m10-12-sonar-webhook.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/admin/webhooks",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "URL: the endpoint of the Jenkins plugin",
+    "x": 31.56,
+    "y": 39.75,
+    "l": 34.78,
+    "h": 4.5
+   },
+   {
+    "n": 2,
+    "libellé": "Secret: Jenkins checks the signature",
+    "x": 31.56,
+    "y": 61.75,
+    "l": 36.88,
+    "h": 4.5
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m10-13-sonar-webhook-refused": {
+  "fichier": "m10-13-sonar-webhook-refused.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/admin/webhooks",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Refused: jenkins resolves to a private address",
+    "x": 67.73,
+    "y": 84.63,
+    "l": 6.37,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m10-14-sonar-server": {
+  "fichier": "m10-14-sonar-server.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/configure",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Name used by withSonarQubeEnv()",
+    "x": 10.7,
+    "y": 15.02,
+    "l": 77.66,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "The server, reached from the agent network",
+    "x": 10.7,
+    "y": 30.15,
+    "l": 77.66,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Authentication token (Secret text credential)",
+    "x": 10.7,
+    "y": 45.28,
+    "l": 69.95,
+    "h": 4.75
+   },
+   {
+    "n": 4,
+    "libellé": "Webhook secret: checks the callback really comes from this SonarQube",
+    "x": 13.2,
+    "y": 80.03,
+    "l": 67.45,
+    "h": 4.75
+   }
+  ]
+ },
+ "m10-15-sonar-gate-fail": {
+  "fichier": "m10-15-sonar-gate-fail.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api-sonar/5/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "…but the quality gate failed",
+    "x": 72.41,
+    "y": 40.24,
+    "l": 15.77,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "waitForQualityGate aborts the build",
+    "x": 34.22,
+    "y": 75.09,
+    "l": 29.6,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-16-sonar-gate-pass": {
+  "fichier": "m10-16-sonar-gate-pass.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/stock-api-sonar/6/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Tests added: the gate passes",
+    "x": 72.41,
+    "y": 43.11,
+    "l": 13.8,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": null,
+    "x": 29.61,
+    "y": 80.86,
+    "l": 11.82,
+    "h": 2.75
+   }
+  ]
+ },
+ "m10-17-sonar-dashboard": {
+  "fichier": "m10-17-sonar-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/dashboard?id=stock-api",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Quality gate: Passed, after the fix",
+    "x": 6.25,
+    "y": 28.75,
+    "l": 5.63,
+    "h": 8.75
+   },
+   {
+    "n": 2,
+    "libellé": "Coverage of the whole project",
+    "x": 66.02,
+    "y": 58.75,
+    "l": 5.72,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m10-18-sonar-activity": {
+  "fichier": "m10-18-sonar-activity.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/project/activity?id=stock-api",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Version 1.0.5: new feature, no tests",
+    "x": 0.31,
+    "y": 49.13,
+    "l": 2.74,
+    "h": 2.63
+   },
+   {
+    "n": 2,
+    "libellé": "Version 1.0.6: the fix, tests added",
+    "x": 0.31,
+    "y": 23.88,
+    "l": 2.74,
+    "h": 2.63
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m10-19-nexus-login": {
+  "fichier": "m10-19-nexus-login.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8093/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Where the generated password lives, like Jenkins (Module 2)",
+    "x": 39.3,
+    "y": 53,
+    "l": 17.75,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "admin",
+    "x": 36.25,
+    "y": 66,
+    "l": 27.5,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "The generated password",
+    "x": 36.25,
+    "y": 76.5,
+    "l": 27.5,
+    "h": 4.75
+   }
+  ],
+  "outil": {
+   "nom": "Nexus Repository",
+   "version": "3.98.1 (OSS)",
+   "image": "sonatype/nexus3:3.98.1"
+  }
+ },
+ "m10-22-nexus-browse": {
+  "fichier": "m10-22-nexus-browse.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8093/#browse/browse:maven-releases:com/example/stock-api/1.0.2",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The artifact Jenkins uploaded",
+    "x": 4.92,
+    "y": 32,
+    "l": 19.4,
+    "h": 7
+   },
+   {
+    "n": 2,
+    "libellé": "Its POM, generated by the flatten plugin",
+    "x": 4.92,
+    "y": 42.13,
+    "l": 20.44,
+    "h": 7
+   }
+  ],
+  "outil": {
+   "nom": "Nexus Repository",
+   "version": "3.98.1 (OSS)",
+   "image": "sonatype/nexus3:3.98.1"
+  }
+ },
+ "m10-23-grafana-login": {
+  "fichier": "m10-23-grafana-login.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3001/login",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "admin",
+    "x": 35.04,
+    "y": 52.01,
+    "l": 29.92,
+    "h": 4
+   },
+   {
+    "n": 2,
+    "libellé": "GF_SECURITY_ADMIN_PASSWORD (docker-compose.yml)",
+    "x": 35.04,
+    "y": 60.38,
+    "l": 29.92,
+    "h": 4
+   }
+  ],
+  "outil": {
+   "nom": "Grafana",
+   "version": "13.3.1",
+   "image": "grafana/grafana:13.3.1"
+  }
+ },
+ "m10-24-grafana-datasource": {
+  "fichier": "m10-24-grafana-datasource.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3001/connections/datasources/new",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The data source type",
+    "x": 65.27,
+    "y": 9.63,
+    "l": 7.08,
+    "h": 6.25
+   },
+   {
+    "n": 2,
+    "libellé": "The service, reached on the lab network",
+    "x": 42.81,
+    "y": 68.75,
+    "l": 29.53,
+    "h": 4
+   }
+  ],
+  "outil": {
+   "nom": "Grafana",
+   "version": "13.3.1",
+   "image": "grafana/grafana:13.3.1"
+  }
+ },
+ "m10-25-grafana-datasource-ok": {
+  "fichier": "m10-25-grafana-datasource-ok.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3001/connections/datasources/edit/ag4m8wnwc8jcwd",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The connection to Prometheus works",
+    "x": 31.64,
+    "y": 83.75,
+    "l": 23.05,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "Grafana",
+   "version": "13.3.1",
+   "image": "grafana/grafana:13.3.1"
+  }
+ },
+ "m10-26-grafana-dashboard": {
+  "fichier": "m10-26-grafana-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:3001/d/jenkins-lab/jenkins-lab",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "default_jenkins_up — 1 means reachable",
+    "x": 26.95,
+    "y": 14.88,
+    "l": 15.31,
+    "h": 3.75
+   },
+   {
+    "n": 2,
+    "libellé": "Mostly idle: correct, the lab is quiet",
+    "x": 26.64,
+    "y": 43.38,
+    "l": 32.58,
+    "h": 38.82
+   },
+   {
+    "n": 3,
+    "libellé": "A metric that always moves, even at rest",
+    "x": 60.62,
+    "y": 43.38,
+    "l": 32.58,
+    "h": 38.82
+   }
+  ],
+  "outil": {
+   "nom": "Grafana",
+   "version": "13.3.1",
+   "image": "grafana/grafana:13.3.1"
+  }
+ },
+ "m11-01-e2e-java-stages": {
+  "fichier": "m11-01-e2e-java-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8080/job/stock-api-e2e/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Module 10: the real gate, read on the job page",
+    "x": 28.28,
+    "y": 30.38,
+    "l": 20.65,
+    "h": 4
+   },
+   {
+    "n": 2,
+    "libellé": "Stock API: Passed",
+    "x": 37.23,
+    "y": 38.05,
+    "l": 4.13,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "12 tests, 0 failed, across all 3 builds",
+    "x": 58.59,
+    "y": 21.5,
+    "l": 39.69,
+    "h": 28.5
+   },
+   {
+    "n": 4,
+    "libellé": "The published artifact",
+    "x": 36.64,
+    "y": 24.75,
+    "l": 6.01,
+    "h": 5.5
+   }
+  ]
+ },
+ "m11-02-e2e-trigger": {
+  "fichier": "m11-02-e2e-trigger.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8080/job/stock-service-e2e/2/console",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Lab 11.3: the build step triggers the next job",
+    "x": 36.2,
+    "y": 37.51,
+    "l": 21.7,
+    "h": 2.75
+   },
+   {
+    "n": 2,
+    "libellé": "A real, numbered build of the downstream job",
+    "x": 36.2,
+    "y": 40.41,
+    "l": 23.67,
+    "h": 2.75
+   },
+   {
+    "n": 3,
+    "libellé": "image -> registry -> cluster, closed automatically",
+    "x": 36.2,
+    "y": 43.32,
+    "l": 27.63,
+    "h": 2.75
+   }
+  ]
+ },
+ "m12-01-ops1-offline": {
+  "fichier": "m12-01-ops1-offline.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/ops-1/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ops-1 is offline",
+    "x": 20.58,
+    "y": 62.6,
+    "l": 4.65,
+    "h": 2.25
+   },
+   {
+    "n": 2,
+    "libellé": "The real reason given when taking it offline",
+    "x": 30.81,
+    "y": 18.38,
+    "l": 67.16,
+    "h": 2.63
+   },
+   {
+    "n": 3,
+    "libellé": "The same action, now offered in reverse",
+    "x": 62,
+    "y": 8.75,
+    "l": 16.55,
+    "h": 4.75
+   }
+  ]
+ },
+ "m12-01-ssh-credential-ops": {
+  "fichier": "m12-01-ssh-credential-ops.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/credentials/store/system/domain/_/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "ID: ops-agent (not web-1-deploy)",
+    "x": 30.08,
+    "y": 21,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 2,
+    "libellé": "Username on the target: jenkins",
+    "x": 30.08,
+    "y": 42.75,
+    "l": 39.84,
+    "h": 4.75
+   },
+   {
+    "n": 3,
+    "libellé": "Private key: entered directly",
+    "x": 30.08,
+    "y": 59.62,
+    "l": 9.45,
+    "h": 2.63
+   },
+   {
+    "n": 4,
+    "libellé": "The private key (hidden by the course)",
+    "x": 32.58,
+    "y": 74.83,
+    "l": 37.34,
+    "h": 22.25
+   }
+  ]
+ },
+ "m12-02-build-after-online": {
+  "fichier": "m12-02-build-after-online.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/job/ops-maintenance-demo/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Build #2 — the one that was queued while ops-1 was offline",
+    "x": 4.41,
+    "y": 71.88,
+    "l": 18.53,
+    "h": 3.34
+   },
+   {
+    "n": 2,
+    "libellé": "It completed successfully, once ops-1 came back",
+    "x": 31.72,
+    "y": 33.67,
+    "l": 22.8,
+    "h": 2.13
+   }
+  ]
+ },
+ "m12-03-restore-dashboard": {
+  "fichier": "m12-03-restore-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8082/ — a fresh, throwaway instance restored from the backup (not the lab's real Jenkins on :8080)",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "A real job, restored — same name, same build history as the primary Jenkins",
+    "x": 40.75,
+    "y": 33.45,
+    "l": 6.89,
+    "h": 3.5
+   },
+   {
+    "n": 2,
+    "libellé": "ops-1 trying to reconnect here too — both instances share the same lab network, a side-effect of testing in place, not a restore flaw",
+    "x": 18.49,
+    "y": 57.45,
+    "l": 6.74,
+    "h": 2.25
+   }
+  ]
+ },
+ "m12-04-log-recorder": {
+  "fichier": "m12-04-log-recorder.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/log/run-lifecycle/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Real FINE-level entries — never shown in the default Jenkins log",
+    "x": 24.41,
+    "y": 17.72,
+    "l": 2.26,
+    "h": 1.75
+   },
+   {
+    "n": 2,
+    "libellé": "The exact moment a real job entered the queue",
+    "x": 9.61,
+    "y": 54.94,
+    "l": 80.78,
+    "h": 3.1
+   }
+  ]
+ },
+ "m12-05-system-info": {
+  "fichier": "m12-05-system-info.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/systemInfo",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The real JENKINS_HOME path",
+    "x": 33.6,
+    "y": 62.61,
+    "l": 11.68,
+    "h": 3
+   }
+  ]
+ },
+ "m12-06-plugin-update-available": {
+  "fichier": "m12-06-plugin-update-available.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "A real available update: the Coverage plugin (JaCoCo reports, Module 6)",
+    "x": 35.22,
+    "y": 22.95,
+    "l": 18.14,
+    "h": 1.75
+   },
+   {
+    "n": 2,
+    "libellé": "Installed version",
+    "x": 73.95,
+    "y": 21.35,
+    "l": 15.89,
+    "h": 10.07
+   },
+   {
+    "n": 3,
+    "libellé": "The newer version the real Update Center just reported",
+    "x": 40.91,
+    "y": 22.95,
+    "l": 12.45,
+    "h": 1.75
+   }
+  ]
+ },
+ "m12-07-plugin-installed-restart": {
+  "fichier": "m12-07-plugin-installed-restart.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/manage/pluginManager/updates/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The download is complete",
+    "x": 28.75,
+    "y": 27.88,
+    "l": 7.15,
+    "h": 3.27
+   },
+   {
+    "n": 2,
+    "libellé": "Safe Restart: waits for the installation and any running job before restarting",
+    "x": 30.81,
+    "y": 43.65,
+    "l": 38.7,
+    "h": 2.75
+   }
+  ]
+ },
+ "m12-09-disk-space-offline": {
+  "fichier": "m12-09-disk-space-offline.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "/computer/(built-in)/",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The real, exact reason Jenkins itself took this node offline",
+    "x": 28.59,
+    "y": 27.63,
+    "l": 69.38,
+    "h": 2.63
+   }
+  ]
+ },
+ "m13-01-pipeline-stages": {
+  "fichier": "m13-01-pipeline-stages.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8080/job/capstone-e2e/multi-pipeline-graph",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Stage 1: mvn test (Module 6)",
+    "x": 23.69,
+    "y": 19.81,
+    "l": 7.73,
+    "h": 4.25
+   },
+   {
+    "n": 2,
+    "libellé": "Stage 2: SonarQube gate (Module 10)",
+    "x": 27.21,
+    "y": 19.81,
+    "l": 6.91,
+    "h": 4.25
+   },
+   {
+    "n": 3,
+    "libellé": "Stage 5: Trivy security gate (Module 11)",
+    "x": 37.75,
+    "y": 19.81,
+    "l": 6.64,
+    "h": 4.25
+   },
+   {
+    "n": 4,
+    "libellé": "Stage 7: Helm, kind cluster (Module 8)",
+    "x": 44.79,
+    "y": 19.81,
+    "l": 11.91,
+    "h": 4.25
+   },
+   {
+    "n": 5,
+    "libellé": "Stage 9: both real front doors checked",
+    "x": 51.82,
+    "y": 19.81,
+    "l": 6.45,
+    "h": 4.25
+   }
+  ]
+ },
+ "m13-02-sonar-dashboard": {
+  "fichier": "m13-02-sonar-dashboard.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:9000/dashboard?id=capstone",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "Quality gate: Passed, first analysis",
+    "x": 6.25,
+    "y": 28.75,
+    "l": 5.63,
+    "h": 8.75
+   },
+   {
+    "n": 2,
+    "libellé": "Coverage of the whole project",
+    "x": 37.11,
+    "y": 67.25,
+    "l": 5.72,
+    "h": 2.88
+   }
+  ],
+  "outil": {
+   "nom": "SonarQube",
+   "version": "26.11.0.134175 (Community Build)",
+   "image": "sonarqube:26.11.0.134175-community"
+  }
+ },
+ "m13-03-nexus-browse": {
+  "fichier": "m13-03-nexus-browse.jpg",
+  "largeur": 1920,
+  "hauteur": 1200,
+  "url": "http://localhost:8093/#browse/browse:maven-releases:com/example/capstone/1.0.1",
+  "marqueurs": [
+   {
+    "n": 1,
+    "libellé": "The artifact this exact pipeline run uploaded",
+    "x": 4.92,
+    "y": 32,
+    "l": 19.12,
+    "h": 7
+   },
+   {
+    "n": 2,
+    "libellé": "Its POM, generated by the flatten plugin",
+    "x": 4.92,
+    "y": 42.13,
+    "l": 20.16,
+    "h": 7
+   }
+  ],
+  "outil": {
+   "nom": "Nexus Repository",
+   "version": "3.98.1 (OSS)",
+   "image": "sonatype/nexus3:3.98.1"
+  }
+ }
+}
