@@ -26,6 +26,7 @@ import OutilGitlab from '../components/devops/outils/Gitlab'
 import OutilLogs from '../components/devops/outils/Logs'
 import OutilReseauAws from '../components/devops/outils/ReseauAws'
 import OutilInsights from '../components/devops/outils/Insights'
+import Palette from '../components/devops/Palette'
 import { useStyles } from '../components/devops/outils/styles'
 
 // Outils DevOps : boîte à outils (calculs dans le navigateur, rien n'est
@@ -58,6 +59,7 @@ function OutilIam({ T, S }) {
 }
 
 const OUTILS = [['k8s', '☸️ YAML Kubernetes'], ['helm', '⎈ Helm'], ['tfplan', '🏗️ Plan Terraform'], ['tfpv', '🛡️ Terraform · TFLint'], ['query', '🧮 Query Generator'], ['iam', '🔑 Règle IAM'], ['reseau', '🛡️ Réseau AWS'], ['docker', '🐳 Dockerfile'], ['gitlab', '🦊 GitLab CI'], ['analyse', '🧠 Analyse de logs'], ['insights', '📈 Logs Insights'], ['logs', '🔎 Logs (regex / grok)'], ['dns', '🌍 DNS (dig)'], ['cidr', '🌐 CIDR'], ['cron', '⏰ Cron'], ['chmod', '🔐 chmod'], ['base64', '🔤 Base64'], ['jwt', '🎫 JWT'], ['temps', '🕒 Horodatage'], ['json', '🧾 JSON / YAML']]
+const ONGLETS = [['outils', '🧰 Boîte à outils'], ['commandes', '⌨️ Commandes'], ['incidents', '🚑 Incidents AWS'], ['entrainement', '🎓 S\'entraîner'], ['telecharger', '📦 Télécharger']]
 const compléterCommandes = d => ({
   commandes: Array.isArray(d?.commandes) ? d.commandes : [],
   profils: Array.isArray(d?.profils) && d.profils.length ? d.profils : [{ id: 'dev', nom: 'dev', valeurs: {} }, { id: 'prod', nom: 'prod', valeurs: {} }],
@@ -112,7 +114,10 @@ export default function OutilsDevops() {
         </div>
         <h1 style={{ fontFamily: serif, fontStyle: 'italic', fontWeight: 500, fontSize: 32, margin: '0 0 12px', lineHeight: 1.1 }}>🧰 Outils DevOps</h1>
         <div role="tablist" style={{ display: 'flex', gap: 6, marginBottom: 14, flexWrap: 'wrap' }}>
-          {[['outils', '🧰 Boîte à outils'], ['commandes', `⌨️ Commandes (${data.commandes.length})`], ['incidents', '🚑 Incidents AWS'], ['entrainement', '🎓 S\'entraîner'], ['telecharger', '📦 Télécharger']].map(([id, nom]) => <button key={id} role="tab" aria-selected={onglet === id} onClick={() => choisirOnglet(id)} style={{ ...S.puce(onglet === id), minHeight: 44, fontSize: 14.5 }}>{nom}</button>)}
+          {ONGLETS.map(([id, nom]) => <button key={id} role="tab" aria-selected={onglet === id} onClick={() => choisirOnglet(id)} style={{ ...S.puce(onglet === id), minHeight: 44, fontSize: 14.5 }}>{id === 'commandes' ? `${nom} (${data.commandes.length})` : nom}</button>)}
+        </div>
+        <div style={{ margin: '-4px 0 12px' }}>
+          <Palette T={T} S={S} outils={OUTILS} onglets={ONGLETS} onChoisir={(type, id) => (type === 'outil' ? ouvrirOutil(id) : choisirOnglet(id))} />
         </div>
         {onglet === 'outils' && (
           <>
